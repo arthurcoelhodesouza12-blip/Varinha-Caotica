@@ -4,9 +4,9 @@
 
 **Roguelike de salas em pixel art, com 11 personagens, 120 itens que se combinam e online para até 4 amigos.**
 
-[![Baixar para Windows](https://img.shields.io/badge/BAIXAR-Windows-f0c060?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/arthurcoelhodesouza12-blip/Varinha-Caotica/releases/latest/download/VarinhaCaotica-Windows.zip)
-[![Versão](https://img.shields.io/github/v/release/arthurcoelhodesouza12-blip/Varinha-Caotica?style=for-the-badge&label=vers%C3%A3o&color=8a6cd8)](https://github.com/arthurcoelhodesouza12-blip/Varinha-Caotica/releases/latest)
-![Online](https://img.shields.io/badge/online-2%20a%204%20jogadores-5fd3a0?style=for-the-badge)
+### [⬇️ Baixar para Windows](https://github.com/arthurcoelhodesouza12-blip/Varinha-Caotica/releases/latest/download/VarinhaCaotica-Windows.zip)
+
+[Todas as versões](https://github.com/arthurcoelhodesouza12-blip/Varinha-Caotica/releases) · Online para 2 a 4 jogadores · Atualiza sozinho pelo menu
 
 <img src="imagens/menu.png" width="820" alt="Escolha de personagem na roda">
 
