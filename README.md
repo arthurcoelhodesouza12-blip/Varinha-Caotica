@@ -8,7 +8,7 @@
 
 [Todas as versões](https://github.com/arthurcoelhodesouza12-blip/Varinha-Caotica/releases) · Online para 2 a 4 jogadores · Atualiza sozinho pelo menu
 
-<img src="imagens/menu.png" width="820" alt="Escolha de personagem na roda">
+<img src="imagens/roda.gif" width="820" alt="Roda de personagens girando">
 
 </div>
 
