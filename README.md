@@ -2,7 +2,7 @@
 
 # 🪄 Varinha Caótica
 
-**Roguelike de salas em pixel art, com 11 personagens, 120 itens que se combinam e online para até 4 amigos.**
+**Roguelike de salas em pixel art, com 11 personagens, 250 itens que se combinam e online para até 4 amigos.**
 
 ### [⬇️ Baixar para Windows](https://github.com/arthurcoelhodesouza12-blip/Varinha-Caotica/releases/latest/download/VarinhaCaotica-Windows.zip)
 
@@ -24,7 +24,8 @@ Desça por **6 andares** de masmorra (Catacumbas, Caverna, Forja, Galáxia e mai
 </p>
 
 - ⚔️ **11 personagens**, cada um com um jeito próprio de atacar
-- 🎒 **100 itens passivos e 20 ativos** que mudam o seu ataque e se combinam entre si
+- 🎒 **230 itens passivos e 20 ativos** que mudam o seu ataque e se combinam entre si
+- 💎 **Raridade:** Comum, Incomum, Raro, Épico e Lendário, pela força do item
 - ✨ **Conjuntos:** junte 3 itens do mesmo tipo e ganhe um poder extra
 - 🔥 **Combo:** matar em sequência dá prêmios
 - 🗝️ Salas secretas, loja, tesouro, Sala do Cofre, baús dourados e eventos
